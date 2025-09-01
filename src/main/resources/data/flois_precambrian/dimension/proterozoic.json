@@ -234,7 +234,7 @@
         "Name": "minecraft:stone"
       },
       "default_fluid": {
-        "Name": "minecraft:air"
+        "Name": "minecraft:water"
       },
       "spawn_target": [],
       "noise": {

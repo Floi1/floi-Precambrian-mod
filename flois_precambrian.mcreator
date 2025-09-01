@@ -102,7 +102,7 @@
       "name": "Hadeanheatlava",
       "type": "feature",
       "compiles": true,
-      "locked_code": false,
+      "locked_code": true,
       "registry_name": "hadeanheatlava",
       "metadata": {
         "files": [
@@ -128,7 +128,7 @@
       "name": "Hadeanheatlava2",
       "type": "feature",
       "compiles": true,
-      "locked_code": false,
+      "locked_code": true,
       "registry_name": "hadeanheatlava_2",
       "metadata": {
         "files": [
@@ -703,7 +703,7 @@
       "name": "Waterholesgen",
       "type": "feature",
       "compiles": true,
-      "locked_code": false,
+      "locked_code": true,
       "registry_name": "waterholesgen",
       "metadata": {
         "files": [
@@ -1051,7 +1051,7 @@
       "name": "Proterozoic",
       "type": "dimension",
       "compiles": true,
-      "locked_code": false,
+      "locked_code": true,
       "registry_name": "proterozoic",
       "metadata": {
         "files": [
@@ -1288,7 +1288,6 @@
           "src/main/resources/assets/flois_precambrian/models/block/tawuia.json",
           "src/main/java/net/floisprecambrian/block/TawuiaBlock.java",
           "src/main/resources/assets/flois_precambrian/blockstates/tawuia.json",
-          "src/main/java/net/floisprecambrian/block/entity/TawuiaBlockEntity.java",
           "src/main/resources/data/flois_precambrian/loot_table/blocks/tawuia.json",
           "src/main/resources/assets/flois_precambrian/models/item/tawuia.json"
         ]
@@ -1426,7 +1425,6 @@
       "registry_name": "grypania",
       "metadata": {
         "files": [
-          "src/main/java/net/floisprecambrian/block/entity/GrypaniaBlockEntity.java",
           "src/main/resources/assets/flois_precambrian/models/block/grypania.json",
           "src/main/resources/data/flois_precambrian/loot_table/blocks/grypania.json",
           "src/main/java/net/floisprecambrian/block/GrypaniaBlock.java",
@@ -1493,7 +1491,6 @@
           "src/main/resources/assets/flois_precambrian/models/block/redalgae.json",
           "src/main/java/net/floisprecambrian/block/RedalgaeBlock.java",
           "src/main/resources/assets/flois_precambrian/blockstates/redalgae.json",
-          "src/main/java/net/floisprecambrian/block/entity/RedalgaeBlockEntity.java",
           "src/main/resources/data/flois_precambrian/loot_table/blocks/redalgae.json",
           "src/main/resources/assets/flois_precambrian/models/item/redalgae.json"
         ]
@@ -1558,7 +1555,6 @@
           "src/main/resources/assets/flois_precambrian/models/block/greenalgae.json",
           "src/main/resources/assets/flois_precambrian/models/item/greenalgae.json",
           "src/main/resources/assets/flois_precambrian/blockstates/greenalgae.json",
-          "src/main/java/net/floisprecambrian/block/entity/GreenalgaeBlockEntity.java",
           "src/main/java/net/floisprecambrian/block/GreenalgaeBlock.java"
         ]
       },
@@ -1638,7 +1634,6 @@
           "src/main/java/net/floisprecambrian/block/StromatoliteBlock.java",
           "src/main/resources/assets/flois_precambrian/blockstates/stromatolite.json",
           "src/main/resources/assets/flois_precambrian/models/item/stromatolite.json",
-          "src/main/java/net/floisprecambrian/block/entity/StromatoliteBlockEntity.java",
           "src/main/resources/assets/flois_precambrian/models/block/stromatolite.json",
           "src/main/resources/data/flois_precambrian/loot_table/blocks/stromatolite.json"
         ]
@@ -1745,7 +1740,6 @@
       "metadata": {
         "files": [
           "src/main/resources/assets/flois_precambrian/blockstates/horodyskia.json",
-          "src/main/java/net/floisprecambrian/block/entity/HorodyskiaBlockEntity.java",
           "src/main/resources/assets/flois_precambrian/models/block/horodyskia.json",
           "src/main/java/net/floisprecambrian/block/HorodyskiaBlock.java",
           "src/main/resources/data/flois_precambrian/loot_table/blocks/horodyskia.json",
@@ -3226,7 +3220,6 @@
       "src/main/resources/META-INF/accesstransformer.cfg",
       "src/main/java/net/floisprecambrian/init/FloisPrecambrianModTrades.java",
       "src/main/java/net/floisprecambrian/init/FloisPrecambrianModBlocks.java",
-      "src/main/java/net/floisprecambrian/init/FloisPrecambrianModBlockEntities.java",
       "src/main/java/net/floisprecambrian/init/FloisPrecambrianModItems.java"
     ]
   },
