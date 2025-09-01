@@ -1,4 +1,3 @@
-
 package net.floisprecambrian.block;
 
 import net.minecraft.world.phys.BlockHitResult;
@@ -26,7 +25,7 @@ public class IronsandBlock extends FallingBlock {
 	}
 
 	public IronsandBlock() {
-		super(BlockBehaviour.Properties.of().instrument(NoteBlockInstrument.BASEDRUM).sound(SoundType.SAND).strength(0.5f, 1f));
+		super(BlockBehaviour.Properties.of().sound(SoundType.SAND).strength(0.5f, 1f).instrument(NoteBlockInstrument.BASEDRUM));
 	}
 
 	@Override

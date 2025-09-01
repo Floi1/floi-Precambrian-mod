@@ -16,7 +16,7 @@ public class CloudinaBlockValidPlacementConditionProcedure {
 			properHeight = true;
 		}
 		if (properHeight == true) {
-			if ((world.getBlockState(BlockPos.containing(x, y, z))).getBlock() == Blocks.WATER) {
+			if ((world.getBlockState(BlockPos.containing(x, y, z))).getBlock() == Blocks.AIR) {
 				foundWater = true;
 			} else if ((world.getBlockState(BlockPos.containing(x, y, z))).getBlock() == Blocks.WATER) {
 				foundWater = true;

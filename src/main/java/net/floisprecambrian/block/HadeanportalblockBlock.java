@@ -1,16 +1,14 @@
-
 package net.floisprecambrian.block;
 
 import net.minecraft.world.level.block.state.BlockState;
 import net.minecraft.world.level.block.state.BlockBehaviour;
-import net.minecraft.world.level.block.SoundType;
 import net.minecraft.world.level.block.Block;
 import net.minecraft.world.level.BlockGetter;
 import net.minecraft.core.BlockPos;
 
 public class HadeanportalblockBlock extends Block {
 	public HadeanportalblockBlock() {
-		super(BlockBehaviour.Properties.of().sound(SoundType.STONE).strength(5f, 100f).requiresCorrectToolForDrops());
+		super(BlockBehaviour.Properties.of().strength(5f, 100f).requiresCorrectToolForDrops());
 	}
 
 	@Override

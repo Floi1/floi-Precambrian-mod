@@ -1,4 +1,3 @@
-
 package net.floisprecambrian.world.dimension;
 
 import net.neoforged.neoforge.client.event.RegisterDimensionSpecialEffectsEvent;

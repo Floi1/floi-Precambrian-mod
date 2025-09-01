@@ -3216,6 +3216,20 @@
       "advancements.archeanbiomes.descr": "Found all biomes in the Archean"
     }
   },
+  "metadata": {
+    "files": [
+      "src/main/resources/mixins.flois_precambrian.json",
+      "src/main/java/net/floisprecambrian/FloisPrecambrianMod.java",
+      "src/main/resources/pack.mcmeta",
+      "src/main/resources/META-INF/neoforge.mods.toml",
+      "src/main/java/net/floisprecambrian/init/FloisPrecambrianModTabs.java",
+      "src/main/resources/META-INF/accesstransformer.cfg",
+      "src/main/java/net/floisprecambrian/init/FloisPrecambrianModTrades.java",
+      "src/main/java/net/floisprecambrian/init/FloisPrecambrianModBlocks.java",
+      "src/main/java/net/floisprecambrian/init/FloisPrecambrianModBlockEntities.java",
+      "src/main/java/net/floisprecambrian/init/FloisPrecambrianModItems.java"
+    ]
+  },
   "foldersRoot": {
     "name": "~",
     "children": [
@@ -3252,5 +3266,5 @@
     "credits": "made by floi",
     "modElementsPackage": "net.floisprecambrian"
   },
-  "mcreatorVersion": 202500113416
+  "mcreatorVersion": 202500228610
 }

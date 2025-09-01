@@ -1,15 +1,15 @@
 {
   "replace": false,
   "values": [
-    "flois_precambrian:ancientmud",
-    "flois_precambrian:microbialmatt",
-    "flois_precambrian:rippledironsand",
-    "flois_precambrian:ironsand",
-    "flois_precambrian:archean_microbialmat",
-    "flois_precambrian:rippledblacksand",
-    "flois_precambrian:dark_ash",
-    "flois_precambrian:ash",
     "flois_precambrian:light_ash",
-    "flois_precambrian:blacksand"
+    "flois_precambrian:rippledblacksand",
+    "flois_precambrian:ancientmud",
+    "flois_precambrian:ash",
+    "flois_precambrian:archean_microbialmat",
+    "flois_precambrian:rippledironsand",
+    "flois_precambrian:blacksand",
+    "flois_precambrian:microbialmatt",
+    "flois_precambrian:dark_ash",
+    "flois_precambrian:ironsand"
   ]
 }

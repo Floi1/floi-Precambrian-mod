@@ -1,4 +1,3 @@
-
 package net.floisprecambrian.world.teleporter;
 
 import net.neoforged.neoforge.registries.RegisterEvent;

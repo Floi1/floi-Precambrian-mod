@@ -1,4 +1,3 @@
-
 package net.floisprecambrian.block;
 
 import org.checkerframework.checker.units.qual.s;

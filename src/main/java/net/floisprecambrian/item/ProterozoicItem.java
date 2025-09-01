@@ -1,4 +1,3 @@
-
 package net.floisprecambrian.item;
 
 import net.minecraft.world.level.Level;

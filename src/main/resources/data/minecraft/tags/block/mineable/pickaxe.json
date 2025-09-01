@@ -1,17 +1,17 @@
 {
   "replace": false,
   "values": [
-    "flois_precambrian:ironstone",
-    "flois_precambrian:stromatolite",
-    "flois_precambrian:stromatolitestem",
+    "flois_precambrian:lavacobblestone",
     "flois_precambrian:proterozoicportalblock",
+    "flois_precambrian:meteoriticiron",
+    "flois_precambrian:lavarock",
+    "flois_precambrian:molten_lavacobblestone",
+    "flois_precambrian:zirconore",
     "flois_precambrian:archeanportalblock",
     "flois_precambrian:zirconblock",
-    "flois_precambrian:zirconore",
-    "flois_precambrian:meteoriticiron",
     "flois_precambrian:hadeanportalblock",
-    "flois_precambrian:molten_lavacobblestone",
-    "flois_precambrian:lavarock",
-    "flois_precambrian:lavacobblestone"
+    "flois_precambrian:ironstone",
+    "flois_precambrian:stromatolite",
+    "flois_precambrian:stromatolitestem"
   ]
 }

@@ -1,4 +1,3 @@
-
 package net.floisprecambrian.block;
 
 import net.minecraft.world.level.block.state.BlockState;
