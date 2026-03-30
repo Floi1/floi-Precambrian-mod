@@ -1,0 +1,8 @@
+{
+  "parent": "block/cross",
+  "textures": {
+    "cross": "flois_precambrian:block/auroralumina",
+    "particle": "flois_precambrian:block/auroralumina"
+  },
+  "render_type": "translucent"
+}

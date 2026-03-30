@@ -1,9 +1,9 @@
 {
-  "_fv": 79,
+  "_fv": 85,
   "_type": "feature",
   "definition": {
     "skipPlacement": false,
-    "generationStep": "LOCAL_MODIFICATIONS",
+    "generationStep": "TOP_LAYER_MODIFICATION",
     "restrictionBiomes": [
       {
         "value": "CUSTOM:Ediacaranland"

@@ -3027,6 +3027,199 @@
         ]
       },
       "path": "~/Proterozoic/Ediacaran "
+    },
+    {
+      "name": "Akrophyllas",
+      "type": "block",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "akrophyllas",
+      "metadata": {
+        "files": [
+          "src/main/java/net/floisprecambrian/block/AkrophyllasBlock.java",
+          "src/main/resources/data/flois_precambrian/loot_table/blocks/akrophyllas.json",
+          "src/main/java/net/floisprecambrian/block/entity/AkrophyllasBlockEntity.java",
+          "src/main/java/net/floisprecambrian/client/renderer/block/AkrophyllasRenderer.java",
+          "src/main/resources/assets/flois_precambrian/models/block/akrophyllas.json",
+          "src/main/resources/assets/flois_precambrian/blockstates/akrophyllas.json",
+          "src/main/resources/assets/flois_precambrian/models/item/akrophyllas.json"
+        ]
+      },
+      "path": "~/Proterozoic/Ediacaran "
+    },
+    {
+      "name": "AkrophyllasBlockAdded",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "akrophyllas_block_added",
+      "metadata": {
+        "dependencies": [
+          {
+            "name": "x",
+            "type": "number"
+          },
+          {
+            "name": "y",
+            "type": "number"
+          },
+          {
+            "name": "z",
+            "type": "number"
+          },
+          {
+            "name": "world",
+            "type": "world"
+          }
+        ],
+        "files": [
+          "src/main/java/net/floisprecambrian/procedures/AkrophyllasBlockAddedProcedure.java"
+        ]
+      },
+      "path": "~/Proterozoic/Ediacaran "
+    },
+    {
+      "name": "Akrophyllasgen1",
+      "type": "feature",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "akrophyllasgen_1",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/flois_precambrian/neoforge/biome_modifier/akrophyllasgen_1_biome_modifier.json",
+          "src/main/resources/data/flois_precambrian/worldgen/configured_feature/akrophyllasgen_1.json",
+          "src/main/resources/data/flois_precambrian/worldgen/placed_feature/akrophyllasgen_1.json"
+        ]
+      },
+      "path": "~/Proterozoic/Ediacaran "
+    },
+    {
+      "name": "Ausia",
+      "type": "block",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "ausia",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/flois_precambrian/models/item/ausia.json",
+          "src/main/resources/assets/flois_precambrian/models/block/ausia.json",
+          "src/main/java/net/floisprecambrian/block/entity/AusiaBlockEntity.java",
+          "src/main/resources/data/flois_precambrian/loot_table/blocks/ausia.json",
+          "src/main/resources/assets/flois_precambrian/blockstates/ausia.json",
+          "src/main/java/net/floisprecambrian/block/AusiaBlock.java"
+        ]
+      },
+      "path": "~/Proterozoic/Ediacaran "
+    },
+    {
+      "name": "AusiaBlockAdded",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "ausia_block_added",
+      "metadata": {
+        "dependencies": [
+          {
+            "name": "x",
+            "type": "number"
+          },
+          {
+            "name": "y",
+            "type": "number"
+          },
+          {
+            "name": "z",
+            "type": "number"
+          },
+          {
+            "name": "world",
+            "type": "world"
+          }
+        ],
+        "files": [
+          "src/main/java/net/floisprecambrian/procedures/AusiaBlockAddedProcedure.java"
+        ]
+      },
+      "path": "~/Proterozoic/Ediacaran "
+    },
+    {
+      "name": "Ausiagen1",
+      "type": "feature",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "ausiagen_1",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/flois_precambrian/worldgen/configured_feature/ausiagen_1.json",
+          "src/main/resources/data/flois_precambrian/neoforge/biome_modifier/ausiagen_1_biome_modifier.json",
+          "src/main/resources/data/flois_precambrian/worldgen/placed_feature/ausiagen_1.json"
+        ]
+      },
+      "path": "~/Proterozoic/Ediacaran "
+    },
+    {
+      "name": "Auroralumina",
+      "type": "block",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "auroralumina",
+      "metadata": {
+        "files": [
+          "src/main/java/net/floisprecambrian/block/entity/AuroraluminaBlockEntity.java",
+          "src/main/java/net/floisprecambrian/block/AuroraluminaBlock.java",
+          "src/main/resources/assets/flois_precambrian/blockstates/auroralumina.json",
+          "src/main/resources/data/flois_precambrian/loot_table/blocks/auroralumina.json",
+          "src/main/resources/assets/flois_precambrian/models/block/auroralumina.json",
+          "src/main/resources/assets/flois_precambrian/models/item/auroralumina.json"
+        ]
+      },
+      "path": "~/Proterozoic/Ediacaran "
+    },
+    {
+      "name": "AuroraluminaBlockAdded",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "auroralumina_block_added",
+      "metadata": {
+        "dependencies": [
+          {
+            "name": "x",
+            "type": "number"
+          },
+          {
+            "name": "y",
+            "type": "number"
+          },
+          {
+            "name": "z",
+            "type": "number"
+          },
+          {
+            "name": "world",
+            "type": "world"
+          }
+        ],
+        "files": [
+          "src/main/java/net/floisprecambrian/procedures/AuroraluminaBlockAddedProcedure.java"
+        ]
+      },
+      "path": "~/Proterozoic/Ediacaran "
+    },
+    {
+      "name": "Auroraluminagen1",
+      "type": "feature",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "auroraluminagen_1",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/flois_precambrian/neoforge/biome_modifier/auroraluminagen_1_biome_modifier.json",
+          "src/main/resources/data/flois_precambrian/worldgen/configured_feature/auroraluminagen_1.json",
+          "src/main/resources/data/flois_precambrian/worldgen/placed_feature/auroraluminagen_1.json"
+        ]
+      },
+      "path": "~/Proterozoic/Ediacaran "
     }
   ],
   "variable_elements": [],
@@ -3078,12 +3271,7 @@
       "~CUSTOM:Lightash",
       "~CUSTOM:Blacksand"
     ],
-    "BLOCKS:minecraft:overworld_carver_replaceables": [
-      "~CUSTOM:Ironsand",
-      "~Blocks.COBBLESTONE",
-      "~Blocks.STONE#0",
-      "~Blocks.SNOW"
-    ]
+    "BLOCKS:minecraft:overworld_carver_replaceables": []
   },
   "tab_element_order": {},
   "language_map": {
@@ -3128,7 +3316,7 @@
       "advancements.proterozoiceon.descr": "Enter the Proterozoic",
       "biome.flois_hadean_mod.hadean_fields2": "Hadean fields",
       "block.flois_precambrian.lavacobblestone": "Lava cobblestone",
-      "block.flois_precambrian.swartpuntia": "Paracharnia",
+      "block.flois_precambrian.swartpuntia": "Swrtpuntia",
       "block.flois_hadean_mod.greenalgae": "Green algae",
       "block.flois_hadean_mod.zirconore": "Zircon ore block",
       "block.flois_hadean_mod.light_ash": "Light ash",
@@ -3207,20 +3395,24 @@
       "block.flois_precambrian.helicolocellus": "Helicolocellus",
       "item.flois_hadean_mod.archean": "Archean Portal Igniter (wip)",
       "block.flois_hadean_mod.rippledblacksand": "Rippled black sand",
-      "advancements.archeanbiomes.descr": "Found all biomes in the Archean"
+      "advancements.archeanbiomes.descr": "Found all biomes in the Archean",
+      "block.flois_precambrian.akrophyllas": "Akrophyllas",
+      "block.flois_precambrian.ausia": "Ausia",
+      "block.flois_precambrian.auroralumina": "Ausia"
     }
   },
   "metadata": {
     "files": [
-      "src/main/resources/mixins.flois_precambrian.json",
+      "src/main/java/net/floisprecambrian/init/FloisPrecambrianModTrades.java",
+      "src/main/java/net/floisprecambrian/init/FloisPrecambrianModBlocks.java",
+      "src/main/java/net/floisprecambrian/init/FloisPrecambrianModBlockEntities.java",
+      "src/main/java/net/floisprecambrian/init/FloisPrecambrianModItems.java",
+      "src/main/java/net/floisprecambrian/init/FloisPrecambrianModModels.java",
       "src/main/java/net/floisprecambrian/FloisPrecambrianMod.java",
       "src/main/resources/pack.mcmeta",
       "src/main/resources/META-INF/neoforge.mods.toml",
       "src/main/java/net/floisprecambrian/init/FloisPrecambrianModTabs.java",
-      "src/main/resources/META-INF/accesstransformer.cfg",
-      "src/main/java/net/floisprecambrian/init/FloisPrecambrianModTrades.java",
-      "src/main/java/net/floisprecambrian/init/FloisPrecambrianModBlocks.java",
-      "src/main/java/net/floisprecambrian/init/FloisPrecambrianModItems.java"
+      "src/main/resources/META-INF/accesstransformer.cfg"
     ]
   },
   "foldersRoot": {
@@ -3259,5 +3451,5 @@
     "credits": "made by floi",
     "modElementsPackage": "net.floisprecambrian"
   },
-  "mcreatorVersion": 202500228610
+  "mcreatorVersion": 202600113616
 }

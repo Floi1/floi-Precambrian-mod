@@ -1,0 +1,9 @@
+{
+  "type": "neoforge:add_features",
+  "biomes": [
+    "flois_precambrian:ediacaranland",
+    "flois_precambrian:ediacaransea"
+  ],
+  "features": "flois_precambrian:akrophyllasgen_1",
+  "step": "top_layer_modification"
+}

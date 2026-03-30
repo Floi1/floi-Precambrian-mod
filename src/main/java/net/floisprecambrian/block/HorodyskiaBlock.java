@@ -27,7 +27,7 @@ public class HorodyskiaBlock extends Block implements SimpleWaterloggedBlock {
 	public static final BooleanProperty WATERLOGGED = BlockStateProperties.WATERLOGGED;
 
 	public HorodyskiaBlock() {
-		super(BlockBehaviour.Properties.of().mapColor(MapColor.WATER).sound(SoundType.SLIME_BLOCK).strength(0.5f, 10f).noCollission().noOcclusion().isRedstoneConductor((bs, br, bp) -> false));
+		super(BlockBehaviour.Properties.of().mapColor(MapColor.WATER).sound(SoundType.SLIME_BLOCK).strength(0.5f, 10f).noCollission().isRedstoneConductor((bs, br, bp) -> false));
 		this.registerDefaultState(this.stateDefinition.any().setValue(WATERLOGGED, false));
 	}
 
@@ -38,7 +38,7 @@ public class HorodyskiaBlock extends Block implements SimpleWaterloggedBlock {
 
 	@Override
 	public int getLightBlock(BlockState state, BlockGetter worldIn, BlockPos pos) {
-		return 0;
+		return propagatesSkylightDown(state, worldIn, pos) ? 0 : 1;
 	}
 
 	@Override

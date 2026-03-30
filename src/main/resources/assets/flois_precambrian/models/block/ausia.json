@@ -1,0 +1,9 @@
+{
+  "parent": "flois_precambrian:custom/ausia",
+  "textures": {
+    "all": "flois_precambrian:block/ausia",
+    "particle": "flois_precambrian:block/ausia",
+    "0": "flois_precambrian:block/ausia"
+  },
+  "render_type": "translucent"
+}

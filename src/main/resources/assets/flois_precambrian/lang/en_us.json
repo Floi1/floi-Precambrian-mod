@@ -39,7 +39,7 @@
   "advancements.proterozoiceon.descr": "Enter the Proterozoic",
   "biome.flois_hadean_mod.hadean_fields2": "Hadean fields",
   "block.flois_precambrian.lavacobblestone": "Lava cobblestone",
-  "block.flois_precambrian.swartpuntia": "Paracharnia",
+  "block.flois_precambrian.swartpuntia": "Swrtpuntia",
   "block.flois_hadean_mod.greenalgae": "Green algae",
   "block.flois_hadean_mod.zirconore": "Zircon ore block",
   "block.flois_hadean_mod.light_ash": "Light ash",
@@ -118,5 +118,8 @@
   "block.flois_precambrian.helicolocellus": "Helicolocellus",
   "item.flois_hadean_mod.archean": "Archean Portal Igniter (wip)",
   "block.flois_hadean_mod.rippledblacksand": "Rippled black sand",
-  "advancements.archeanbiomes.descr": "Found all biomes in the Archean"
+  "advancements.archeanbiomes.descr": "Found all biomes in the Archean",
+  "block.flois_precambrian.akrophyllas": "Akrophyllas",
+  "block.flois_precambrian.ausia": "Ausia",
+  "block.flois_precambrian.auroralumina": "Ausia"
 }

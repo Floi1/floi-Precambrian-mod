@@ -34,7 +34,7 @@ public class StromatolitestemBlock extends Block implements SimpleWaterloggedBlo
 
 	@Override
 	public int getLightBlock(BlockState state, BlockGetter worldIn, BlockPos pos) {
-		return 0;
+		return propagatesSkylightDown(state, worldIn, pos) ? 0 : 1;
 	}
 
 	@Override

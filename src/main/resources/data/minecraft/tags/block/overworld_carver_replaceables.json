@@ -1,9 +1,4 @@
 {
   "replace": false,
-  "values": [
-    "minecraft:snow_block",
-    "minecraft:stone",
-    "minecraft:cobblestone",
-    "flois_precambrian:ironsand"
-  ]
+  "values": []
 }

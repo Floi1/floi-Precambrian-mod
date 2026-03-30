@@ -60,5 +60,8 @@ public class FloisPrecambrianModTabs {
 				tabData.accept(FloisPrecambrianModBlocks.SWARTPUNTIA.get().asItem());
 				tabData.accept(FloisPrecambrianModBlocks.FINKOELLA.get().asItem());
 				tabData.accept(FloisPrecambrianModBlocks.CLOUDINA.get().asItem());
+				tabData.accept(FloisPrecambrianModBlocks.AKROPHYLLAS.get().asItem());
+				tabData.accept(FloisPrecambrianModBlocks.AUSIA.get().asItem());
+				tabData.accept(FloisPrecambrianModBlocks.AURORALUMINA.get().asItem());
 			}).withSearchBar().build());
 }

@@ -1,5 +1,5 @@
 {
-  "_fv": 79,
+  "_fv": 85,
   "_type": "dimension",
   "definition": {
     "biomesInDimension": [
@@ -10,6 +10,7 @@
         "value": "CUSTOM:Archeanshallowocean"
       }
     ],
+    "biomesInDimensionCaves": [],
     "worldGenType": "Normal world gen",
     "mainFillerBlock": {
       "value": "CUSTOM:Lavarock"
@@ -25,7 +26,7 @@
     "defaultEffects": "overworld",
     "useCustomEffects": false,
     "hasClouds": true,
-    "cloudHeight": 256.0,
+    "cloudHeight": 256,
     "skyType": "NORMAL",
     "sunHeightAffectsFog": true,
     "canRespawnHere": false,

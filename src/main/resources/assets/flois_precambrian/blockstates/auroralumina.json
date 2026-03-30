@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "flois_precambrian:block/auroralumina"
+    },
+    "facing=east": {
+      "model": "flois_precambrian:block/auroralumina",
+      "y": 90
+    },
+    "facing=south": {
+      "model": "flois_precambrian:block/auroralumina",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "flois_precambrian:block/auroralumina",
+      "y": 270
+    }
+  }
+}
