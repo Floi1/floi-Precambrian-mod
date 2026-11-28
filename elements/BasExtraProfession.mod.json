@@ -1,0 +1,45 @@
+{
+  "_fv": 89,
+  "_type": "villagertrade",
+  "definition": {
+    "villagerProfession": "TOOLSMITH",
+    "trades": [
+      {
+        "price1": "Items.IRON_INGOT",
+        "countPrice1": 1,
+        "price2": "",
+        "countPrice2": 1,
+        "offer": "CUSTOM:Hadean",
+        "countOffer": 1,
+        "level": 1,
+        "maxTrades": 4,
+        "xp": 30,
+        "priceMultiplier": 0.2
+      },
+      {
+        "price1": "Items.IRON_INGOT",
+        "countPrice1": 1,
+        "price2": "",
+        "countPrice2": 1,
+        "offer": "CUSTOM:Archean",
+        "countOffer": 1,
+        "level": 1,
+        "maxTrades": 4,
+        "xp": 30,
+        "priceMultiplier": 0.3
+      },
+      {
+        "price1": "Items.IRON_INGOT",
+        "countPrice1": 1,
+        "price2": "",
+        "countPrice2": 1,
+        "offer": "CUSTOM:Proterozoic",
+        "countOffer": 1,
+        "level": 1,
+        "maxTrades": 4,
+        "xp": 30,
+        "priceMultiplier": 0.4
+      }
+    ]
+  }
+}

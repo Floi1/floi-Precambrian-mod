@@ -1,8 +1,9 @@
 {
-  "parent": "block/cube_all",
+  "parent": "flois_precambrian:custom/akrophyllas",
   "textures": {
     "all": "flois_precambrian:block/akrophyllas",
-    "particle": "flois_precambrian:block/akrophyllas"
+    "particle": "flois_precambrian:block/akrophyllas",
+    "0": "flois_precambrian:block/akrophyllass"
   },
   "render_type": "translucent"
 }

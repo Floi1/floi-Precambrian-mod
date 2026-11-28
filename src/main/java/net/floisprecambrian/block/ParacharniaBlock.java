@@ -1,7 +1,5 @@
 package net.floisprecambrian.block;
 
-import org.checkerframework.checker.units.qual.s;
-
 import net.minecraft.world.phys.shapes.VoxelShape;
 import net.minecraft.world.phys.shapes.Shapes;
 import net.minecraft.world.phys.shapes.CollisionContext;
@@ -31,17 +29,17 @@ public class ParacharniaBlock extends Block implements SimpleWaterloggedBlock {
 	private final ImmutableMap<BlockState, VoxelShape> shapes = this.makeShapes();
 
 	public ParacharniaBlock() {
-		super(BlockBehaviour.Properties.of().sound(SoundType.CORAL_BLOCK).strength(1f, 10f).lightLevel(s -> 1).noCollission().isRedstoneConductor((bs, br, bp) -> false));
+		super(BlockBehaviour.Properties.of().sound(SoundType.CORAL_BLOCK).strength(1f, 10f).lightLevel(blockstate -> 1).noCollission().isRedstoneConductor((bs, br, bp) -> false));
 		this.registerDefaultState(this.stateDefinition.any().setValue(FACING, Direction.NORTH).setValue(WATERLOGGED, false));
 	}
 
 	private ImmutableMap<BlockState, VoxelShape> makeShapes() {
 		return this.getShapeForEachState(state -> {
 			return switch (state.getValue(FACING)) {
-				default -> box(0, 0, 0, 16, 24, 16);
 				case NORTH -> box(0, 0, 0, 16, 24, 16);
 				case EAST -> box(0, 0, 0, 16, 24, 16);
 				case WEST -> box(0, 0, 0, 16, 24, 16);
+				default -> box(0, 0, 0, 16, 24, 16);
 			};
 		});
 	}
@@ -74,8 +72,11 @@ public class ParacharniaBlock extends Block implements SimpleWaterloggedBlock {
 
 	@Override
 	public BlockState getStateForPlacement(BlockPlaceContext context) {
+		BlockState state = super.getStateForPlacement(context);
+		if (state == null)
+			return null;
 		boolean flag = context.getLevel().getFluidState(context.getClickedPos()).getType() == Fluids.WATER;
-		return super.getStateForPlacement(context).setValue(FACING, context.getHorizontalDirection().getOpposite()).setValue(WATERLOGGED, flag);
+		return state.setValue(FACING, context.getHorizontalDirection().getOpposite()).setValue(WATERLOGGED, flag);
 	}
 
 	public BlockState rotate(BlockState state, Rotation rot) {

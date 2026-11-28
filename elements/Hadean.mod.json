@@ -1,29 +1,17 @@
 {
-  "_fv": 85,
+  "_fv": 89,
   "_type": "dimension",
   "definition": {
     "biomesInDimension": [
-      {
-        "value": "CUSTOM:Hadeanwastes"
-      },
-      {
-        "value": "CUSTOM:HadeanHeat"
-      },
-      {
-        "value": "CUSTOM:Hadeancoldheat"
-      },
-      {
-        "value": "CUSTOM:Hadeanshot"
-      }
+      "CUSTOM:Hadeanwastes",
+      "CUSTOM:HadeanHeat",
+      "CUSTOM:Hadeancoldheat",
+      "CUSTOM:Hadeanshot"
     ],
     "biomesInDimensionCaves": [],
     "worldGenType": "Normal world gen",
-    "mainFillerBlock": {
-      "value": "CUSTOM:Lavarock"
-    },
-    "fluidBlock": {
-      "value": "Blocks.FLOWING_LAVA"
-    },
+    "mainFillerBlock": "CUSTOM:Lavarock",
+    "fluidBlock": "Blocks.FLOWING_LAVA",
     "seaLevel": 80,
     "generateOreVeins": true,
     "generateAquifers": true,
@@ -47,6 +35,8 @@
     "fixedTimeValue": 6000,
     "coordinateScale": 10.0,
     "infiniburnTag": "minecraft:infiniburn_overworld",
+    "enableCustomSkyboxTextures": false,
+    "enableCustomSunMoonTextures": false,
     "bedWorks": true,
     "hasSkyLight": true,
     "imitateOverworldBehaviour": true,
@@ -55,16 +45,10 @@
     "minMonsterSpawnLightLimit": 0,
     "maxMonsterSpawnLightLimit": 0,
     "monsterSpawnBlockLightLimit": 0,
-    "portalFrame": {
-      "value": "CUSTOM:Hadeanportalblock"
-    },
-    "portalParticles": {
-      "value": "PORTAL"
-    },
+    "portalFrame": "CUSTOM:Hadeanportalblock",
+    "portalParticles": "PORTAL",
     "portalLuminance": 0,
-    "portalSound": {
-      "value": "block.portal.ambient"
-    },
+    "portalSound": "block.portal.ambient",
     "enableIgniter": true,
     "igniterName": "Hadean Portal Igniter (WIP)",
     "igniterRarity": "RARE",
@@ -72,9 +56,7 @@
       "fixedValue": []
     },
     "creativeTabs": [
-      {
-        "value": "CUSTOM:Hadeantab"
-      }
+      "CUSTOM:Hadeantab"
     ],
     "texture": "hadean_tool",
     "portalTexture": "hadean_portal",

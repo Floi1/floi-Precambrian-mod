@@ -15,14 +15,10 @@ description="floi's Precambrian mod for 1.21.1 neoforge"
 # Start of user code block mod configuration
 # End of user code block mod configuration
 
-
-# Start of user code block custom mixins
-# End of user code block custom mixins
-
 [[dependencies.flois_precambrian]]
     modId="neoforge"
     type="required"
-    versionRange="[21.1.190,)"
+    versionRange="[21.1.232,)"
     ordering="AFTER"
     side="BOTH"
 

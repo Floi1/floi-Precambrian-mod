@@ -3038,8 +3038,6 @@
         "files": [
           "src/main/java/net/floisprecambrian/block/AkrophyllasBlock.java",
           "src/main/resources/data/flois_precambrian/loot_table/blocks/akrophyllas.json",
-          "src/main/java/net/floisprecambrian/block/entity/AkrophyllasBlockEntity.java",
-          "src/main/java/net/floisprecambrian/client/renderer/block/AkrophyllasRenderer.java",
           "src/main/resources/assets/flois_precambrian/models/block/akrophyllas.json",
           "src/main/resources/assets/flois_precambrian/blockstates/akrophyllas.json",
           "src/main/resources/assets/flois_precambrian/models/item/akrophyllas.json"
@@ -3103,7 +3101,6 @@
         "files": [
           "src/main/resources/assets/flois_precambrian/models/item/ausia.json",
           "src/main/resources/assets/flois_precambrian/models/block/ausia.json",
-          "src/main/java/net/floisprecambrian/block/entity/AusiaBlockEntity.java",
           "src/main/resources/data/flois_precambrian/loot_table/blocks/ausia.json",
           "src/main/resources/assets/flois_precambrian/blockstates/ausia.json",
           "src/main/java/net/floisprecambrian/block/AusiaBlock.java"
@@ -3165,7 +3162,6 @@
       "registry_name": "auroralumina",
       "metadata": {
         "files": [
-          "src/main/java/net/floisprecambrian/block/entity/AuroraluminaBlockEntity.java",
           "src/main/java/net/floisprecambrian/block/AuroraluminaBlock.java",
           "src/main/resources/assets/flois_precambrian/blockstates/auroralumina.json",
           "src/main/resources/data/flois_precambrian/loot_table/blocks/auroralumina.json",
@@ -3220,58 +3216,74 @@
         ]
       },
       "path": "~/Proterozoic/Ediacaran "
+    },
+    {
+      "name": "BasExtraProfession",
+      "type": "villagertrade",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "bas_extra_profession",
+      "metadata": {
+        "files": []
+      }
     }
   ],
   "variable_elements": [],
   "sound_elements": [],
   "tag_elements": {
-    "BLOCKS:minecraft:needs_iron_tool": [
-      "~CUSTOM:Proterozoicportalblock",
-      "~CUSTOM:Zirconblock",
-      "~CUSTOM:Zirconore",
-      "~CUSTOM:Meteoriticiron",
-      "~CUSTOM:Hadeanportalblock",
-      "~CUSTOM:MoltenLavacobblestone",
-      "~CUSTOM:Lavarock",
-      "~CUSTOM:Blackcobblestone"
+    "BLOCKS:minecraft:mineable/shovel": [
+      "~Ancientmud@CUSTOM:Ancientmud",
+      "~Microbialmatt@CUSTOM:Microbialmatt",
+      "~Rippledironsand@CUSTOM:Rippledironsand",
+      "~Ironsand@CUSTOM:Ironsand",
+      "~Microbialmat@CUSTOM:Microbialmat",
+      "~Rippledblacksand@CUSTOM:Rippledblacksand",
+      "~Darkash@CUSTOM:Darkash",
+      "~Ash@CUSTOM:Ash",
+      "~Lightash@CUSTOM:Lightash",
+      "~Blacksand@CUSTOM:Blacksand"
     ],
     "BLOCKS:minecraft:mineable/pickaxe": [
-      "~CUSTOM:Ironstone",
-      "~CUSTOM:Stromatolite",
-      "~CUSTOM:Stromatolitestem",
-      "~CUSTOM:Proterozoicportalblock",
-      "~CUSTOM:Archeanportalblock",
-      "~CUSTOM:Zirconblock",
-      "~CUSTOM:Zirconore",
-      "~CUSTOM:Meteoriticiron",
-      "~CUSTOM:Hadeanportalblock",
-      "~CUSTOM:MoltenLavacobblestone",
-      "~CUSTOM:Lavarock",
-      "~CUSTOM:Blackcobblestone"
+      "~Ironstone@CUSTOM:Ironstone",
+      "~Stromatolite@CUSTOM:Stromatolite",
+      "~Stromatolitestem@CUSTOM:Stromatolitestem",
+      "~Proterozoicportalblock@CUSTOM:Proterozoicportalblock",
+      "~Archeanportalblock@CUSTOM:Archeanportalblock",
+      "~Zirconblock@CUSTOM:Zirconblock",
+      "~Zirconore@CUSTOM:Zirconore",
+      "~Meteoriticiron@CUSTOM:Meteoriticiron",
+      "~Hadeanportalblock@CUSTOM:Hadeanportalblock",
+      "~MoltenLavacobblestone@CUSTOM:MoltenLavacobblestone",
+      "~Lavarock@CUSTOM:Lavarock",
+      "~Blackcobblestone@CUSTOM:Blackcobblestone"
     ],
-    "BLOCKS:minecraft:mineable/hoe": [
-      "~CUSTOM:Cloudina",
-      "~CUSTOM:Finkoella",
-      "~CUSTOM:Swartpuntia",
-      "~CUSTOM:Paracharnia",
-      "~CUSTOM:Charnia"
+    "BLOCKS:minecraft:needs_iron_tool": [
+      "~Proterozoicportalblock@CUSTOM:Proterozoicportalblock",
+      "~Zirconblock@CUSTOM:Zirconblock",
+      "~Zirconore@CUSTOM:Zirconore",
+      "~Meteoriticiron@CUSTOM:Meteoriticiron",
+      "~Hadeanportalblock@CUSTOM:Hadeanportalblock",
+      "~MoltenLavacobblestone@CUSTOM:MoltenLavacobblestone",
+      "~Lavarock@CUSTOM:Lavarock",
+      "~Blackcobblestone@CUSTOM:Blackcobblestone"
     ],
     "BLOCKS:minecraft:needs_stone_tool": [
-      "~CUSTOM:Archeanportalblock"
+      "~Archeanportalblock@CUSTOM:Archeanportalblock"
     ],
-    "BLOCKS:minecraft:mineable/shovel": [
-      "~CUSTOM:Ancientmud",
-      "~CUSTOM:Microbialmatt",
-      "~CUSTOM:Rippledironsand",
-      "~CUSTOM:Ironsand",
-      "~CUSTOM:Microbialmat",
-      "~CUSTOM:Rippledblacksand",
-      "~CUSTOM:Darkash",
-      "~CUSTOM:Ash",
-      "~CUSTOM:Lightash",
-      "~CUSTOM:Blacksand"
+    "BLOCKS:minecraft:mineable/hoe": [
+      "~Finkoella@CUSTOM:Finkoella",
+      "~Cloudina@CUSTOM:Cloudina",
+      "~Swartpuntia@CUSTOM:Swartpuntia",
+      "~Paracharnia@CUSTOM:Paracharnia",
+      "~Charnia@CUSTOM:Charnia"
     ],
-    "BLOCKS:minecraft:overworld_carver_replaceables": []
+    "BLOCKS:minecraft:overworld_carver_replaceables": [
+      "~Proterozoic@CUSTOM:Ironsand",
+      "~Proterozoic@Blocks.COBBLESTONE",
+      "~Proterozoic@Blocks.STONE#0",
+      "~Proterozoic@Blocks.SNOW",
+      "~Hadean@CUSTOM:Lavarock"
+    ]
   },
   "tab_element_order": {},
   "language_map": {
@@ -3405,7 +3417,6 @@
     "files": [
       "src/main/java/net/floisprecambrian/init/FloisPrecambrianModTrades.java",
       "src/main/java/net/floisprecambrian/init/FloisPrecambrianModBlocks.java",
-      "src/main/java/net/floisprecambrian/init/FloisPrecambrianModBlockEntities.java",
       "src/main/java/net/floisprecambrian/init/FloisPrecambrianModItems.java",
       "src/main/java/net/floisprecambrian/init/FloisPrecambrianModModels.java",
       "src/main/java/net/floisprecambrian/FloisPrecambrianMod.java",
@@ -3451,5 +3462,5 @@
     "credits": "made by floi",
     "modElementsPackage": "net.floisprecambrian"
   },
-  "mcreatorVersion": 202600113616
+  "mcreatorVersion": 202600233518
 }

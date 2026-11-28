@@ -21,7 +21,6 @@ import net.minecraft.network.FriendlyByteBuf;
 import net.floisprecambrian.init.FloisPrecambrianModTabs;
 import net.floisprecambrian.init.FloisPrecambrianModItems;
 import net.floisprecambrian.init.FloisPrecambrianModBlocks;
-import net.floisprecambrian.init.FloisPrecambrianModBlockEntities;
 
 import java.util.concurrent.ConcurrentLinkedQueue;
 import java.util.Queue;
@@ -44,7 +43,6 @@ public class FloisPrecambrianMod {
 		NeoForge.EVENT_BUS.register(this);
 		modEventBus.addListener(this::registerNetworking);
 		FloisPrecambrianModBlocks.REGISTRY.register(modEventBus);
-		FloisPrecambrianModBlockEntities.REGISTRY.register(modEventBus);
 		FloisPrecambrianModItems.REGISTRY.register(modEventBus);
 		FloisPrecambrianModTabs.REGISTRY.register(modEventBus);
 		// Start of user code block mod init

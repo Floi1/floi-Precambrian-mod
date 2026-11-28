@@ -1,41 +1,21 @@
 {
-  "_fv": 85,
+  "_fv": 89,
   "_type": "dimension",
   "definition": {
     "biomesInDimension": [
-      {
-        "value": "CUSTOM:Cryogenianland"
-      },
-      {
-        "value": "CUSTOM:Cryogenianocean"
-      },
-      {
-        "value": "CUSTOM:Paleoproterozoicland"
-      },
-      {
-        "value": "CUSTOM:Paleoproterozoicocean"
-      },
-      {
-        "value": "CUSTOM:Neoproterozoiclands"
-      },
-      {
-        "value": "CUSTOM:Mesoproterozoicocean"
-      },
-      {
-        "value": "CUSTOM:Ediacaranland"
-      },
-      {
-        "value": "CUSTOM:Ediacaransea"
-      }
+      "CUSTOM:Cryogenianland",
+      "CUSTOM:Cryogenianocean",
+      "CUSTOM:Paleoproterozoicland",
+      "CUSTOM:Paleoproterozoicocean",
+      "CUSTOM:Neoproterozoiclands",
+      "CUSTOM:Mesoproterozoicocean",
+      "CUSTOM:Ediacaranland",
+      "CUSTOM:Ediacaransea"
     ],
     "biomesInDimensionCaves": [],
     "worldGenType": "Normal world gen",
-    "mainFillerBlock": {
-      "value": "Blocks.STONE#0"
-    },
-    "fluidBlock": {
-      "value": "Blocks.FLOWING_WATER"
-    },
+    "mainFillerBlock": "Blocks.STONE#0",
+    "fluidBlock": "Blocks.FLOWING_WATER",
     "seaLevel": 67,
     "generateOreVeins": false,
     "generateAquifers": false,
@@ -55,6 +35,8 @@
     "fixedTimeValue": 0,
     "coordinateScale": 1.0,
     "infiniburnTag": "minecraft:infiniburn_overworld",
+    "enableCustomSkyboxTextures": false,
+    "enableCustomSunMoonTextures": false,
     "bedWorks": true,
     "hasSkyLight": true,
     "imitateOverworldBehaviour": true,
@@ -63,16 +45,10 @@
     "minMonsterSpawnLightLimit": 0,
     "maxMonsterSpawnLightLimit": 7,
     "monsterSpawnBlockLightLimit": 0,
-    "portalFrame": {
-      "value": "CUSTOM:Proterozoicportalblock"
-    },
-    "portalParticles": {
-      "value": "PORTAL"
-    },
+    "portalFrame": "CUSTOM:Proterozoicportalblock",
+    "portalParticles": "PORTAL",
     "portalLuminance": 0,
-    "portalSound": {
-      "value": "block.portal.ambient"
-    },
+    "portalSound": "block.portal.ambient",
     "enableIgniter": true,
     "igniterName": "Proterozoic Portal Igniter (wip)",
     "igniterRarity": "RARE",
@@ -80,9 +56,7 @@
       "fixedValue": []
     },
     "creativeTabs": [
-      {
-        "value": "CUSTOM:Hadeantab"
-      }
+      "CUSTOM:Hadeantab"
     ],
     "texture": "proterozoic_tool",
     "portalTexture": "proterozoic_portal_",

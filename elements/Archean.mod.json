@@ -1,23 +1,15 @@
 {
-  "_fv": 85,
+  "_fv": 89,
   "_type": "dimension",
   "definition": {
     "biomesInDimension": [
-      {
-        "value": "CUSTOM:Archeanwaterholes"
-      },
-      {
-        "value": "CUSTOM:Archeanshallowocean"
-      }
+      "CUSTOM:Archeanwaterholes",
+      "CUSTOM:Archeanshallowocean"
     ],
     "biomesInDimensionCaves": [],
     "worldGenType": "Normal world gen",
-    "mainFillerBlock": {
-      "value": "CUSTOM:Lavarock"
-    },
-    "fluidBlock": {
-      "value": "Blocks.FLOWING_WATER"
-    },
+    "mainFillerBlock": "CUSTOM:Lavarock",
+    "fluidBlock": "Blocks.FLOWING_WATER",
     "seaLevel": 70,
     "generateOreVeins": true,
     "generateAquifers": true,
@@ -37,6 +29,8 @@
     "fixedTimeValue": 0,
     "coordinateScale": 1.0,
     "infiniburnTag": "minecraft:infiniburn_overworld",
+    "enableCustomSkyboxTextures": false,
+    "enableCustomSunMoonTextures": false,
     "bedWorks": true,
     "hasSkyLight": true,
     "imitateOverworldBehaviour": true,
@@ -45,16 +39,10 @@
     "minMonsterSpawnLightLimit": 0,
     "maxMonsterSpawnLightLimit": 7,
     "monsterSpawnBlockLightLimit": 0,
-    "portalFrame": {
-      "value": "CUSTOM:Archeanportalblock"
-    },
-    "portalParticles": {
-      "value": "PORTAL"
-    },
+    "portalFrame": "CUSTOM:Archeanportalblock",
+    "portalParticles": "PORTAL",
     "portalLuminance": 0,
-    "portalSound": {
-      "value": "block.portal.ambient"
-    },
+    "portalSound": "block.portal.ambient",
     "enableIgniter": true,
     "igniterName": "Archean Portal Igniter (wip)",
     "igniterRarity": "RARE",
@@ -62,9 +50,7 @@
       "fixedValue": []
     },
     "creativeTabs": [
-      {
-        "value": "CUSTOM:Hadeantab"
-      }
+      "CUSTOM:Hadeantab"
     ],
     "texture": "archean_tool",
     "portalTexture": "archean_portal_",

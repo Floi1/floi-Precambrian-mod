@@ -1,4 +1,3 @@
-
 package net.floisprecambrian.world.teleporter;
 
 import net.neoforged.neoforge.registries.RegisterEvent;
@@ -32,7 +31,7 @@ import java.util.Comparator;
 
 import com.google.common.collect.ImmutableSet;
 
-@EventBusSubscriber(bus = EventBusSubscriber.Bus.MOD)
+@EventBusSubscriber
 public class HadeanTeleporter {
 	public static Holder<PoiType> poi = null;
 

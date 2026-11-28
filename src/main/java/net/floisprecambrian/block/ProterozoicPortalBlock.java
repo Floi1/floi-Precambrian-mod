@@ -2,8 +2,6 @@ package net.floisprecambrian.block;
 
 import org.slf4j.Logger;
 
-import org.checkerframework.checker.units.qual.s;
-
 import net.neoforged.api.distmarker.OnlyIn;
 import net.neoforged.api.distmarker.Dist;
 
@@ -55,7 +53,7 @@ public class ProterozoicPortalBlock extends NetherPortalBlock {
 	}
 
 	public ProterozoicPortalBlock() {
-		super(BlockBehaviour.Properties.of().noCollission().randomTicks().pushReaction(PushReaction.BLOCK).strength(-1.0F).sound(SoundType.GLASS).lightLevel(s -> 0).noLootTable());
+		super(BlockBehaviour.Properties.of().noCollission().randomTicks().pushReaction(PushReaction.BLOCK).strength(-1.0F).sound(SoundType.GLASS).lightLevel(state -> 0).noLootTable());
 	}
 
 	private ProterozoicTeleporter getTeleporter(ServerLevel level) {
